@@ -2,7 +2,7 @@
 
 ```toml
 [dependencies]
-microsandbox = "0.8.5"
+microsandbox = "0.8.6"
 tokio = { version = "1", features = ["full"] }
 ```
 
